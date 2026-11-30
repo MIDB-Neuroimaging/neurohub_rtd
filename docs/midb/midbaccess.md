@@ -1,5 +1,5 @@
 # MIDB Access
-To gain UCard access to MIDB, please fill out the [Employee/Student Access Form through RFSS.](https://facilities.umn.edu/our-services/research-facility-support-services-rfss/rfss-research-building-access/rfss-research){:target="_blank"}
+To gain UCard access to MIDB, please fill out the [Employee/Student Access Form through RFSS](https://facilities.umn.edu/our-services/research-facility-support-services-rfss/rfss-research-building-access/rfss-research){:target="_blank"}. Once filled out please notify your PI as well as your MIDB project manager. If you do not have a lead project manager from one of the research hubs at MIDB please [submit a research engagement request](https://redcap.ahc.umn.edu/redcap/surveys/?s=4FM7TMAXMC7RL4KY){:target="_blank"}. If you've already submitted an engagement request, please email midbresearch@umn.edu.
 
 ## 3TD Scanner Access
 To gain access to the imaging suite, researchers must complete the online safety trainings required by CMRR. [See CMRR Access.](../cmrr/user.md){:target="_blank"}
