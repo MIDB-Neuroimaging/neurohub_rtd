@@ -15,7 +15,7 @@ This SOP outlines how to map to a CMRR server (i.e. Naxos) from the 3T-D console
     - Click “finish”
     -  You’ll be prompted for your CMRR username and password
         - Username: 
-            - cmrr\CMRRusername
+            - <mark>cmrr\CMRRusername</mark>
             or
             - CMRRusername@cmrr.umn.edu
         - Password: CMRR password
