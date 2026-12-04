@@ -10,7 +10,7 @@
 
 ### Tier 1 (disk) <--> Tier 2 (s3)
 
-Data can be transferred between Tier 1 and Tier 2 via the s3cmd command - details one the [MRI Tier 2 Storage guide](https://msi.umn.edu/storage/second-tier-storage){:target="_blank"}.
+Data can be transferred between Tier 1 and Tier 2 via the s3cmd command - details on the [MRI Tier 2 Storage guide](https://msi.umn.edu/storage/second-tier-storage){:target="_blank"}.
 
 ### Tier 1 (disk) <--> Local storage
 
