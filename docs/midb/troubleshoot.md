@@ -35,7 +35,7 @@
 ### Stimulation Monitor Warnings
 **This warning message** (Figure 2) always appears upon initiating T2. Just click OK.
 <figure markdown="span" align='center'>
-    ![](../images/stim1.png)
+    ![](../images/stim1_XA.png)
     <figcaption style='margin-top: 10px;'>Figure 2. Stimulation Warning at T2</figcaption>
 </figure>
 
@@ -80,7 +80,7 @@ When you see error message like below (Figure 4)
 ## Scanner Table
 ### Emergency table stop button pressed
 <figure markdown="span" align='center'>
-    ![](../images/table1.png)
+    ![](../images/table1_XA.png)
 </figure>
 
 - Reset the table stop by turning red control button clockwise
